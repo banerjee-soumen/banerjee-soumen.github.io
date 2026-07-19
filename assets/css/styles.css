@@ -561,10 +561,11 @@ blockquote {
 .photo-card {
   overflow: hidden;
   margin: 0;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--paper);
-  box-shadow: 0 8px 24px rgba(23, 36, 46, 0.05);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
 }
 
 .photo-card a {
@@ -577,17 +578,21 @@ blockquote {
   height: auto;
   aspect-ratio: 4 / 3;
   transition: transform 180ms ease;
-  object-fit: cover;
+  border: 0;
+  background: transparent;
+  object-fit: contain;
+  object-position: center;
 }
 
 .photo-card a:hover img {
-  transform: scale(1.025);
+  transform: none;
 }
 
 .photo-caption {
   display: block;
   padding: 0.9rem 1rem 1rem;
   font-weight: 700;
+  text-align: center;
 }
 
 .site-footer {
