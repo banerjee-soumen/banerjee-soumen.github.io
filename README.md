@@ -30,7 +30,7 @@ Edit the corresponding HTML file in a text editor:
 - `more.html` — talk, video link, photography copy, and Flickr links;
 - `404.html` — custom not-found page.
 
-The shared design is in `assets/css/styles.css`. Images are in `assets/images/`.
+The shared page design is in `assets/css/styles.css`. The LaTeX-style one-page CV treatment for the Home page is in `assets/css/resume.css`. Images are in `assets/images/`.
 
 Keep factual changes synchronized where the same paper appears on both `index.html` and `research.html`. Do not change a publication or review status in only one place unless the difference is intentional.
 

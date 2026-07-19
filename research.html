@@ -60,8 +60,7 @@
             <details class="abstract-disclosure">
               <summary><span class="show-label">Show abstract</span><span class="hide-label">Close abstract</span></summary>
               <div class="abstract">
-              <p>We study full implementation with evidence in an environment with bounded utilities. We show that a social choice function is Nash implementable in a direct revelation mechanism if and only if it satisfies the measurability condition proposed by Ben-Porath and Lipman (2012). Building on a novel classification of lies according to their refutability with evidence, the mechanism requires only two agents, accounts for mixed-strategy equilibria and accommodates evidentiary costs.</p>
-              <p>While monetary transfers are used, they are off the equilibrium and can be balanced with three or more agents. In a richer model of evidence due to Kartik and Terceiux (2012), we establish pure-strategy implementation with two or more agents in a direct revelation mechanism. We also obtain a necessary and sufficient condition on the evidence structure for renegotiation-proof bilateral contracts, based on the classification of lies.</p>
+              <p>We study full implementation with evidence in an environment with bounded utilities. We show that a social choice function is Nash implementable in a direct revelation mechanism if and only if it satisfies the measurability condition proposed by Ben-Porath and Lipman (2012). Building on a novel classification of lies according to their refutability with evidence, the mechanism requires only two agents, accounts for mixed-strategy equilibria and accommodates evidentiary costs. While monetary transfers are used, they are off the equilibrium and can be balanced with three or more agents. In a richer model of evidence due to Kartik and Terceiux (2012), we establish pure-strategy implementation with two or more agents in a direct revelation mechanism. We also obtain a necessary and sufficient condition on the evidence structure for renegotiation-proof bilateral contracts, based on the classification of lies.</p>
               </div>
             </details>
           </article>
@@ -75,9 +74,7 @@
             <details class="abstract-disclosure">
               <summary><span class="show-label">Show abstract</span><span class="hide-label">Close abstract</span></summary>
               <div class="abstract">
-              <p>Implementation theory has made significant advances in characterizing which social choice functions can be implemented in Nash equilibrium, but these results typically assume sophisticated strategic reasoning by agents. However, evidence exists to show that agents frequently cannot perform such reasoning. In this paper, we present a finite mechanism which fully implements Maskin-monotonic social choice functions as the outcome of the unique correlated equilibrium of the induced game.</p>
-              <p>Due to the results in Hart and Mascollel (2000), this yields that even when agents use a simple adaptive heuristic like regret minimization rather than computing equilibrium strategies, the designer can expect to implement the SCF correctly. We demonstrate the mechanism’s effectiveness through simulations in a bilateral trade environment, where agents using regret matching converge to the desired outcomes despite having no knowledge of others’ preferences or the equilibrium structure.</p>
-              <p>The mechanism does not use integer games or modulo games.</p>
+              <p>How should mechanisms be designed and evaluated when agents learn from feedback rather than solve for equilibrium? This paper answers that question through two lenses: <em>challengeability</em> for design and <em>learnability</em> for evaluation. Challengeability classifies profitable misreports by who can expose them: another agent or only the deviator herself. Using this distinction, we construct a finite mechanism that fully implements any Maskin-monotonic social choice function in correlated equilibrium in finite complete-information quasilinear environments with lotteries and transfers. The mechanism induces a unique correlated-equilibrium outcome at every state, which makes it learnable: under standard no-internal-regret dynamics, the long-run empirical distribution of play converges to the target outcome. Learnability also gives a way to compare mechanisms once agents adapt. We illustrate both lenses in bilateral trade and public-goods environments and compare our mechanism to the Abreu–Matsushima virtual benchmark. In simulations, the row-scaled Hart–Mas-Colell internal-regret rule used in the paper converges quickly to the desired outcome and generates lower burnt-transfer costs and smaller surplus-division distortions than the virtual benchmark in both applications.</p>
               </div>
             </details>
           </article>
@@ -96,7 +93,6 @@
               <p>A particular instance of this framework is also implemented in a cyber-test system consisting of standard industrial microcontroller platforms to emulate practical implementations via smart meters. Experimental results of the proposed system are included to demonstrate the possibility of avoiding dispatch from expensive generation units by reduction in peak demand and providing demand response inherently.</p>
               </div>
             </details>
-            <p class="editor-note"><strong>Note:</strong> This is a market design paper in a top engineering journal. While not strictly economics, it does contain many features close to mechanism and market design.</p>
           </article>
         </section>
 
@@ -112,9 +108,7 @@
             <details class="abstract-disclosure">
               <summary><span class="show-label">Show abstract</span><span class="hide-label">Close abstract</span></summary>
               <div class="abstract">
-              <p>We study a full implementation problem with a state unknown to the designer but known to agents, where agents have uncertain evidence privately drawn from state-dependent distributions. Stochastic evidence enables “perfect deceptions,” where agents’ reports can mimic the evidence distribution of a false state, making differentiation impossible for any mechanism.</p>
-              <p>This yields our main result: a necessary and sufficient condition, No Perfect Deceptions (NPD), for implementation in (mixed-strategy) Bayesian Nash equilibria. The solution requires novel techniques like belief elicitation via competing scoring rules, and an endogenous “test allocation” using the evidence structure. For informationally small agents (McLean and Postlewaite (2002)), a generalized condition (GNPD) is sufficient.</p>
-              <p>Our mechanisms work for two or more agents, avoid integer/modulo games, and use limited liability transfers that vanish in equilibrium.</p>
+              <p>We study a full implementation problem with a state unknown to the designer but known to agents, where agents have uncertain evidence privately drawn from state-dependent distributions. Stochastic evidence enables “perfect deceptions,” where agents’ reports can mimic the evidence distribution of a false state, making differentiation impossible for any mechanism. This yields our main result: a necessary and sufficient condition, No Perfect Deceptions (NPD), for implementation in (mixed-strategy) Bayesian Nash equilibria. The sufficiency construction uses novel techniques such as an endogenous “test allocation” based on the evidence structure and competing scoring rules. We also extend the argument to uncertain state types through a generalized NPD condition on raw state profiles and a finite hierarchy of evidence-grounded beliefs. Sufficiency in this setting requires the creation of a “reflection device” that converts low-probability events into direct incentives for full evidence submission, enabling the mechanism to operate with off-equilibrium penalties which are at most of the order of the outcome. Under nonexclusive information, the condition characterizes exact implementation with zero equilibrium transfers. Under an information-smallness condition (McLean and Postlewaite, 2002), it gives exact outcomes at every finite economy and expected transfers that vanish in the large-economy limit. The mechanisms work for two or more agents, and use no integer/modulo game constructions.</p>
               </div>
             </details>
           </article>
@@ -125,39 +119,18 @@
             <details class="abstract-disclosure">
               <summary><span class="show-label">Show abstract</span><span class="hide-label">Close abstract</span></summary>
               <div class="abstract">
-              <p>Evidence shows that newsrooms use A/B testing to maximize engagement. I demonstrate that such engagement-maximization practices drive political polarization through a co-evolutionary relationship between the bias choices of media firms and the belief updating of viewers. Media sources choose higher levels of bias to avoid competing at the center, but in the process pull viewers outward, reinforcing the popularity of more extreme positions.</p>
-              <p>To counteract this, I propose redesigning news feeds to categorize sources by partisan bias using labels obtained from a novel incentive-compatible mechanism in which sources report on their own and others’ biases and truthful labels are obtained by leveraging competition between sources and occasional clarifying evidence. The resulting labels provide an information shock, enabling viewers to more accurately debias news interpretations.</p>
-              <p>Simulations demonstrate that this redesign yields substantially less polarization than engagement-maximizing feeds and can achieve modest depolarization over time.</p>
+              <p>Evidence shows that newsrooms use A/B testing to maximize engagement. I demonstrate that such engagement-maximization practices drive political polarization through a co-evolutionary relationship between the bias choices of media firms and the belief updating of viewers. Media sources choose higher levels of bias to avoid competing at the center, but in the process pull viewers outward, reinforcing the popularity of more extreme positions. To counteract this, I propose redesigning news feeds to categorize sources by partisan bias using labels obtained from a novel incentive-compatible mechanism in which sources report on their own and others’ biases and truthful labels are obtained by leveraging competition between sources and occasional clarifying evidence. The resulting labels provide an information shock, enabling viewers to more accurately debias news interpretations. Simulations demonstrate that this redesign yields substantially less polarization than engagement-maximizing feeds and can achieve modest depolarization over time.</p>
               </div>
             </details>
           </article>
 
           <article class="paper-card">
-            <h3>Ranked Inspection Protocols</h3>
+            <h3>Auditing the Auditors: Crowdsourced Detection of Media Misinformation</h3>
             <p class="paper-meta"><span class="status">Submitted</span> With Fan Hu</p>
             <details class="abstract-disclosure">
               <summary><span class="show-label">Show abstract</span><span class="hide-label">Close abstract</span></summary>
               <div class="abstract">
-              <p>Insufficient inspection resources frequently weaken the performance of random auditing systems employed by oversight organizations. To tackle this issue, we suggest and evaluate structured checking approaches, crafted to boost regulatory impact by incorporating data from community-based sources. These approaches gather inputs from distributed observers who hold possibly inaccurate, partial, or consistently skewed indicators about participant adherence.</p>
-              <p>The main process entails combining these inputs, applying data analysis techniques to determine hidden participant adherence conditions, and sorting likely violators according to estimated violation odds and overall significance (such as user volume). Checking efforts are then assigned in sequence along this ranked order.</p>
-              <p>Through analysis and computer modeling under scenarios of honest input with uncertainty as well as deliberate misinformation with evolving strategies, we demonstrate that structured checking focuses regulatory efforts efficiently, greatly enhancing prevention results over chance-based approaches, while staying within current budget limits.</p>
-              </div>
-            </details>
-            <p class="editor-note"><strong>Note:</strong> This abstract is heavily obfuscated to preserve the blind process at MS. Please contact me for a clean copy.</p>
-          </article>
-        </section>
-
-        <section class="research-section" aria-labelledby="work-in-progress-heading">
-          <h2 id="work-in-progress-heading">Works in Progress</h2>
-
-          <article class="paper-card">
-            <h3>Protecting the Deviator: A Mechanism against Tacit and Algorithmic Collusion</h3>
-            <details class="abstract-disclosure">
-              <summary><span class="show-label">Show abstract</span><span class="hide-label">Close abstract</span></summary>
-              <div class="abstract">
-              <p>Tacit collusion is challenging to deter even with strong antitrust laws, as proving collusive intent without explicit communication records is difficult. Under tacit collusion, sellers avoid deviating from collusive prices due to the threat of punishments. This paper proposes the Protect the Deviator (PTD) mechanism in which buyers protect deviating sellers from other cartelists’ punishments by making a stream of purchase commitments which resemble the subscription model of sales.</p>
-              <p>This disrupts a cartel’s punishment system and therefore yields non-cooperative prices in equilibrium. Even off-path, buyers commit below the collusive prices, so that they are better off under the mechanism relative to the cartelized market. A simplified version of this mechanism, when tested in a multiagent reinforcement learning framework similar to those used in recent articles on algorithmic collusion, yields significant (47–70%) reductions in the markups (above Nash prices) charged by AI sellers.</p>
-              <p>This mechanism is effective across various market structures including platform markets and direct sales while causing no market distortions.</p>
+              <p>A social media platform trying to limit misinformation has far fewer auditors than outlets. Scarce audits push it to crowdsource detection: let viewers flag which claims look false and send inspections there. But the crowd is itself a biased detector—reports come from partisans and a few informed viewers whose reliabilities the platform does not know. The only way to learn whose reports to trust is to audit, so the detector is calibrated by the very enforcement it is meant to guide. This paper proposes a method for auditing under that circularity. Outlets are pushed to follow their private signals, which may be wrong, rather than their partisan brand; audits target not claims that look false but the public record a brand-following deviation would most likely leave, shielding outlets whose signals were merely unlucky. Each audit also reveals the true story, teaching the platform which viewers to trust and sharpening future audits. The central difficulty is that the cost of deterring one outlet is endogenous to which others are deterred, distinguishing the problem from standard prioritized enforcement. We characterize the optimal mechanism exactly and use simulations to show the value of learning viewer reliabilities.</p>
               </div>
             </details>
           </article>
@@ -168,12 +141,25 @@
             <details class="abstract-disclosure">
               <summary><span class="show-label">Show abstract</span><span class="hide-label">Close abstract</span></summary>
               <div class="abstract">
-              <p>Ride-hailing platforms use ranking systems to prioritize drivers in order dispatch, but their role in market dynamics remains underexplored. We first confirm in a monopoly setting that rankings incentivize drivers to exert higher effort (fatigue offsets), enabling acceptance of lower evening prices while meeting income targets via lean-period priority.</p>
-              <p>Extending to a duopoly, we hypothesize rankings act as tacit collusion devices by forcing driver specialization: Middling ranks across platforms yield worse outcomes than excellence in one, fostering loyalty and reducing inter-platform switching. This softens labor market competition, allowing platforms to bargain harder on payouts and suppress wages.</p>
-              <p>Using agent-based simulations with relative-effort learning, we show: In duopolies with rankings, drivers converge to full loyalty/specialization, lowering average income (~484 RMB/day vs. ~510 in no-ranking) and boosting platform profits (~10,100 RMB/platform/day vs. ~6,750). No-ranking duopolies sustain higher wages due to free switching. Our findings suggest rankings enable collusion without explicit coordination, with antitrust implications for gig economies.</p>
+              <p>Ride-hailing platforms use ranking systems to prioritize drivers in order dispatch, but their role in market dynamics remains underexplored. We first confirm in a monopoly setting that rankings incentivize drivers to exert higher effort (fatigue offsets), enabling acceptance of lower evening prices while meeting income targets via lean-period priority. Extending to a duopoly, we hypothesize rankings act as tacit collusion devices by forcing driver specialization: Middling ranks across platforms yield worse outcomes than excellence in one, fostering loyalty and reducing inter-platform switching. This softens labor market competition, allowing platforms to bargain harder on payouts and suppress wages. Using agent-based simulations with relative-effort learning, we show: In duopolies with rankings, drivers converge to full loyalty/specialization, lowering average income (~484 RMB/day vs. ~510 in no-ranking) and boosting platform profits (~10,100 RMB/platform/day vs. ~6,750). No-ranking duopolies sustain higher wages due to free switching. Our findings suggest rankings enable collusion without explicit coordination, with antitrust implications for gig economies.</p>
               </div>
             </details>
           </article>
+        </section>
+
+        <section class="research-section" aria-labelledby="work-in-progress-heading">
+          <h2 id="work-in-progress-heading">Works in Progress</h2>
+
+          <article class="paper-card">
+            <h3>Interpreting and Countering Collusion in Deep-Learning Pricing Algorithms</h3>
+            <details class="abstract-disclosure">
+              <summary><span class="show-label">Show abstract</span><span class="hide-label">Close abstract</span></summary>
+              <div class="abstract">
+              <p>Algorithmic pricing raises questions of both interpretation and intervention: when autonomous deep-learning systems sustain supracompetitive prices, what strategy have they learned, and how can market institutions alter it? This paper develops an interpretable framework for learned collusion in repeated pricing. Strategic deep-learning networks are embedded in a differentiated-products Bertrand market, with recent price histories compressed into finite states that record price levels, rival price movements, and movement persistence. This representation improves learning efficiency and preserves the dynamic information relevant for reward and punishment while keeping learned behavior economically interpretable: in the baseline environment, agents learn supracompetitive prices and a coherent collusive asymmetry, punishing rival price cuts and accommodating rival price increases. The framework is then used to study an order-book mechanism that assembles temporary buyer commitments and allocates them to sellers willing to make sufficiently deep undercuts, partially insulating those undercuts from retaliatory punishment. Trained under the mechanism, agents set lower realized prices, closing about 47% of the baseline collusion gap. Diagnostics show the reduction works through the intended channel, as protected undercuts become less exposed to punishment, weakening the threat that sustains high prices. The results show how interpretable learning frameworks can connect algorithmic pricing outcomes to economic mechanisms, and how market design can target the enforcement channel behind learned collusion.</p>
+              </div>
+            </details>
+          </article>
+
         </section>
       </div>
     </div>
