@@ -1,8 +1,8 @@
 # Soumen Banerjee — academic website
 
-This is a plain static website prepared for `banerjee-soumen.github.io`. It has no database, build step, analytics, cookies, trackers, third-party fonts, or runtime JavaScript.
+This is a plain static website prepared for `banerjee-soumen.github.io`. The permanent working copy is `C:\Users\Soumen\OneDrive\Code\Website`. It has no database, build step, analytics, cookies, trackers, third-party fonts, or runtime JavaScript.
 
-The review copy has **not** been published or pushed to GitHub.
+The site is published at `https://banerjee-soumen.github.io/`. The files in this folder are the local working copy for reviewed updates.
 
 ## Preview locally
 
@@ -24,7 +24,7 @@ You can also open `index.html` directly, but a local server more closely matches
 
 Edit the corresponding HTML file in a text editor:
 
-- `index.html` — biography, education, position, research interests, selected publications, and working-paper summary;
+- `index.html` — the complete one-page academic résumé, including appointments, education, research, abstracts, teaching, talk, and photography links;
 - `research.html` — paper titles, coauthors, statuses, abstracts, and paper buttons;
 - `teaching.html` — courses, teaching experience, and student feedback;
 - `more.html` — talk, video link, photography copy, and Flickr links;
@@ -43,7 +43,7 @@ Keep factual changes synchronized where the same paper appears on both `index.ht
 5. Preview the page at both a wide and narrow browser width.
 6. Re-run the external-link check before publishing.
 
-## Deploy with GitHub Pages — only after approval
+## Deploy updates with GitHub Pages
 
 1. Copy the contents of this folder into the root of the `banerjee-soumen.github.io` repository.
 2. Review the changed files, then commit and push them to the repository’s default branch.
@@ -74,11 +74,11 @@ Do this only after the GitHub Pages version works at `https://banerjee-soumen.gi
 
 See GitHub’s current guides to [managing a custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) and [verifying a custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages).
 
-## Pre-publication checklist
+## Pre-deployment checklist
 
 - Review `CONTENT_REVIEW.md` and approve or reject each proposed factual correction.
 - Review `LINK_REPORT.md`.
 - Confirm the CV file is the intended public version.
 - Confirm the email address and all publication statuses.
 - Test Home, Research, Teaching, More, and a nonexistent URL.
-- Publish only after final approval.
+- Upload or push the update only after final approval.
